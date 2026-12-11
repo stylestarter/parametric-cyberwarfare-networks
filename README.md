@@ -22,13 +22,13 @@ Supervisor: **Prof. Xavier Venel**
 
 ---
 
-## 🧾 In Short
+## In Short
 
 This thesis models state-level cyber conflict over critical infrastructure as a **parametric zero-sum attacker–defender game**, and derives the analytical conditions under which a **full-support mixed Nash equilibrium** exists. It then tests whether that equilibrium is **dynamically reachable** under two adaptive learning processes, **fictitious play** and **replicator dynamics**, rather than assuming players compute it directly. Finally, it extends the model to a **multi-node infrastructure network with cross-node spillover**, solving the resulting joint game to measure how topology reshapes strategic value. The central result is that, under interdependence, **network position can dominate intrinsic asset value** in determining which targets an adversary prioritises.
 
 ---
 
-## 📌 Abstract
+## Abstract
 
 Cyber operations against critical infrastructure are strategic interactions under uncertainty: attackers choose escalation intensity, defenders choose hardening levels, and neither observes the other's choice. Building on the attacker–defender framework of Ma et al. (2024), this thesis formalises the interaction as a 3 × 3 zero-sum game parameterised by attack rewards, attack costs and defence costs, and studies it in two stages.
 
